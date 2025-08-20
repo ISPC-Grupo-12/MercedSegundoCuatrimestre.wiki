@@ -22,6 +22,8 @@ Diagrama de clases: Lara
 El proyecto será de venta de indumentaria gótica.
 
 Se proyecta una posible reunión dentro de la semana en horario a confirmar. 
+
+
 Dia 18/8/2025
 
 Se actualizan los datos para el readme de los miembros de la organización. Por medio del grupo de WhatsApp. Se programa una reunión de en discord para el día 20 de Agosto. 
