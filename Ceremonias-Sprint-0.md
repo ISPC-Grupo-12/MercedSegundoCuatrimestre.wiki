@@ -13,12 +13,14 @@ Se realiza la reunión de grupo por
 Presentes en la reunión
 Conrado Álvarez ,Lara Gele, Pedro González ,Mayco David Ardiles
 ,Luciano Nazareno Di Leo Rodríguez.
+
 Tareas asignadas
-Wiki: Cintia
-Readme: Pedro
-IEEE 830: Mayco y Luciano
-DER: Conrado
-Diagrama de clases: Lara
+* Wiki: Cintia
+* Readme: Pedro
+* IEEE 830: Mayco y Luciano
+* DER: Conrado
+* Diagrama de clases: Lara
+
 El proyecto será de venta de indumentaria gótica.
 
 Se proyecta una posible reunión dentro de la semana en horario a confirmar. 
