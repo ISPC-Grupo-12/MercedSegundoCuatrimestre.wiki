@@ -59,7 +59,7 @@ Se hablo sobre como haremos el video.
 
 Dia 22/08/2025
 
-En el grupo del equipo nos ponemos de acuerdo en las distintas partes que debemos hablar cada uno.
+En el grupo del equipo nos ponemos de acuerdo para hacer el video en sus distintas partes.
 
 
 
