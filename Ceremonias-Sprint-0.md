@@ -10,7 +10,7 @@ Primer reunión
 
 Se realizo el primer encuentro por meet, se decidió quien era el scrummaster, se presentaron los nuevos integrantes y se llego al acuerdo de que las daylies serian por whatsapp, se pasa un parte a los miembros que no pudieron asistir. 
 
-## Dailies
+## Daily Scrum
 Dia 16/8/2025
 Se realiza la reunión de grupo por 
 
