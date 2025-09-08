@@ -1,10 +1,11 @@
-Planning Meeting
+Planning Meeting    
 08/09 Reunión
 > Presentes
-* Lara Gele
-* Mayco David Ardiles
+* Lara Gele.
+* Mayco David Ardiles.
 * Luciano Nazareno Di Leo Rodríguez.
-* Crintia Osorio Duarte
+* Crintia Osorio Duarte.
+
 Se realizo el encuentro por Discord con el objetivo de dividir las responsabilidades respecto a la entrega del Sprint 1. 
 ## Resolución:
 * Luciano Nazareno Di Leo Rodríguez:
