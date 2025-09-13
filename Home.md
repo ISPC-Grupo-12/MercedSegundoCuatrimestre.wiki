@@ -1,1 +1,26 @@
-# Welcome to the MercedSegundoCuatrimestre wiki!
+# 👗 Bienvenidos a la Wiki de Merced 🧥
+Merced es una marca de ropa que busca exhibir sus productos al mundo a través de una página web que ofrece moda accesible, moderna y global. El proyecto busca resolver la limitación geográfica y los altos costos de mantener su tienda física, trasladando la experiencia de comprar a una plataforma online funcional y atractiva. Gracias a esta nueva modalidad, podremos brindar productos de excelente calidad a clientes de todo el mundo, con envíos internacionales y precios accesibles.
+
+## Sobre el Proyecto
+La página Merced es un sitio web de comercio electrónico pensado para brindar una experiencia intuitiva y estética.
+
+El sitio está pensado para ofrecer:
+
+*  Un catálogo de productos con imágenes y descripciones.
+* Un carrito de compras con gestión de cantidades.
+* La posibilidad de realizar pedidos y pagos en línea.
+* Roles de usuario (estándar y administrador).
+
+## Documentación por Sprint 
+
+* [Ceremonias del Sprint 0](https://github.com/ISPC-Grupo-12/MercedSegundoCuatrimestre/wiki/Ceremonias-Sprint-0)
+* [Ceremonias del Sprint 1](https://github.com/ISPC-Grupo-12/MercedSegundoCuatrimestre/wiki/Ceremonias-Sprint-1)
+
+## Equipo de trabajo
+El proyecto es desarrollado por el equipo Merced Dev:
+* Luciano Di Leo.
+* Pedro González.
+* Lara Gele.
+* Cintia Paola Osorio Duarte.
+* Mayco David Ardiles (a pesar de su condición de observador en la materia FullStack, se involucra activamente en el desarrollo de los contenidos requeridos)
+
