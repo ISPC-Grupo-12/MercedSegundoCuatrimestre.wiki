@@ -15,6 +15,7 @@ El sitio está pensado para ofrecer:
 
 * [Ceremonias del Sprint 0](https://github.com/ISPC-Grupo-12/MercedSegundoCuatrimestre/wiki/Ceremonias-Sprint-0)
 * [Ceremonias del Sprint 1](https://github.com/ISPC-Grupo-12/MercedSegundoCuatrimestre/wiki/Ceremonias-Sprint-1)
+* [Excel con historias de Usuarios del Sprint 1](https://docs.google.com/spreadsheets/d/1bIX0vcRycMcnky6WOBERvKeC5OzQHlcz/edit?usp=sharing&ouid=109040756806699165924&rtpof=true&sd=true)
 
 ## Equipo de trabajo
 El proyecto es desarrollado por el equipo Merced Dev:
