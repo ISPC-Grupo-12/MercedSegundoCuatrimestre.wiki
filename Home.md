@@ -18,8 +18,9 @@ El sitio está pensado para ofrecer:
 
 ![uml-diagrama](https://github.com/user-attachments/assets/f9fc1745-599f-4001-8fb9-99d24184f176)
 
-* 
+* Diagrama DER
 
+<img width="1057" height="860" alt="DER" src="https://github.com/user-attachments/assets/493be220-38f5-407e-9c6b-5a760d84a69b" />
 
 * 
 
