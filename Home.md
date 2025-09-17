@@ -15,9 +15,9 @@ El sitio está pensado para ofrecer:
 
 * Diagrama de clases:
 
-![alt](
+
 ![uml-diagrama](https://github.com/user-attachments/assets/f9fc1745-599f-4001-8fb9-99d24184f176)
-url)
+
 * 
 
 
