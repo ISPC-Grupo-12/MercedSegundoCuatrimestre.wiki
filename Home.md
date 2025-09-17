@@ -11,6 +11,18 @@ El sitio está pensado para ofrecer:
 * La posibilidad de realizar pedidos y pagos en línea.
 * Roles de usuario (estándar y administrador).
 
+## Diagramas del proyecto
+
+* Diagrama de clases:
+
+![alt](
+![uml-diagrama](https://github.com/user-attachments/assets/f9fc1745-599f-4001-8fb9-99d24184f176)
+url)
+* 
+
+
+* 
+
 ## Documentación por Sprint 
 
 * [Ceremonias del Sprint 0](https://github.com/ISPC-Grupo-12/MercedSegundoCuatrimestre/wiki/Ceremonias-Sprint-0)
