@@ -21,6 +21,9 @@ Se realizo el encuentro por Discord con el objetivo de dividir las responsabilid
 * Mayco David Ardiles:
     * Modificar el código del cuatrimestre pasado de python basado en el nuevo Diagrama de clases.
 
+### Reunión del día 07/09/2025 
+ Hubo un meeting donde el compañero Conrado nos  dijo que abandonaba la carrera
+
 ### Reunión del día 09/09 <br/>
 Pequeño encuentro a través de WhatsApp con el objetivo de definir estilos generales en la página 
 
