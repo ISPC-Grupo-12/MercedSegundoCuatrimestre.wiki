@@ -15,14 +15,15 @@ El sitio está pensado para ofrecer:
 
 * Diagrama de clases:
 
-
 ![uml-diagrama](https://github.com/user-attachments/assets/f9fc1745-599f-4001-8fb9-99d24184f176)
 
-* Diagrama DER
+* Diagrama DER:
 
 <img width="1057" height="860" alt="DER" src="https://github.com/user-attachments/assets/493be220-38f5-407e-9c6b-5a760d84a69b" />
 
-* 
+* Diagrama modelo relacional:
+
+<img width="822" height="600" alt="modelo_relacional" src="https://github.com/user-attachments/assets/b85443e8-d7b0-4442-9e19-e683a1034e23" />
 
 ## Documentación por Sprint 
 
