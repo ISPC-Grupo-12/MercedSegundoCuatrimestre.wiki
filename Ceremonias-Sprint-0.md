@@ -71,3 +71,20 @@ En el grupo del equipo nos ponemos de acuerdo para hacer el video en sus distint
 
 
 ## Retrospective meeting
+Sprint 0 – Merced
+
+Período: 12 de agosto al 26 de agosto
+
+Qué funcionó mal
+
+* Hubo complicaciones al trabajar directamente en la rama main en lugar de utilizar una rama feature personal, lo que generó una gran cantidad de commits innecesarios.
+* Se presentaron dificultades al trabajar con la persistencia de datos en los diagramas. Previamente se realizo un meeting para generar coherencia entre ambos.
+
+Qué funcionó bien
+
+* El manejo de ramas se realizó correctamente en la mayoría de los casos: cada integrante trabajó en su rama personal y los cambios fueron integrados a develop antes de pasar a main.
+* La división de tareas fue equitativa.
+* La comunicación dentro del equipo fue clara y eficaz.
+
+Qué se puede mejorar
+* Resolver y subir las actividades personales con mayor anticipación, evitando retrasos y complicaciones al momento de integrar todo en la rama main.
