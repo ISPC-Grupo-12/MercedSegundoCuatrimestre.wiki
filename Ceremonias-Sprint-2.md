@@ -1,5 +1,5 @@
 ## Planning meeting
-### Reunión del día 08/09
+### Reunión del día 01/10
 > Presentes
 * Lara Gele.
 * Mayco David Ardiles.
