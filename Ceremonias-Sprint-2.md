@@ -10,7 +10,7 @@ Se realizo el encuentro por Discord con el objetivo de dividir las responsabilid
 
 **Conclusiones del encuentro:**
 * Luciano Nazareno Di Leo Rodríguez:
-    * Redireccionar a la landig page si es correcto
+    * Validacion de javascript para usuario/contraseña 
     * Integrar envío por correo vía servicio SMTP
     * Subir el frontend a github pages o hosting.
 * Pedro Gonzáles:
@@ -22,9 +22,11 @@ Se realizo el encuentro por Discord con el objetivo de dividir las responsabilid
     * Realizar las validaciones html en la página de contacto y login
 * Lara Gele:
     * Hacer página de quiénes somos. 
-    * Validacion de javascript para usuario/contraseña (JWT).
     * Modelos de caso de uso. 
+    * Actualizar diagrama de clases.
+    * Realizar excel con historias de usuario.
 * Mayco David Ardiles:
-    * Crud.
+    * Realizar el crud de productos.
     * Listado de productos/servicios.
     * Consultas de Join.
+    * Escribir las issues en el kanban board.
