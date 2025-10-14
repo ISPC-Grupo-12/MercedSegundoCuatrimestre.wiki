@@ -29,6 +29,15 @@ El sitio está pensado para ofrecer:
 
 <img width="822" height="600" alt="modelo_relacional" src="https://github.com/user-attachments/assets/b85443e8-d7b0-4442-9e19-e683a1034e23" />
 
+## 📂 Documientación y Entregables del Proyecto
+
+A continuación se incluyen los enlaces a los documentos y recursos principales del proyecto **Merced**:
+
+- 📄 [Documento IEEE830 - Especificación de Requisitos del Software](https://docs.google.com/document/d/1vpxl6agB3Jp6-Vws00ZCgPvGT-IhyKo715ucwviksC0/edit?usp=sharing)
+  *(Contiene la descripción de los requerimientos funcionales y no funcionales del sistema, siguiendo el estándar IEEE 830)*
+
+- 🌐 [Sitio Web desplegado en InfinityFree](https://tiendamerced.fwh.is)
+  *(Versión publicada del frontend del proyecto para visualización y pruebas por parte del cliente)*
 
 ## Documentación por Sprint 
 
