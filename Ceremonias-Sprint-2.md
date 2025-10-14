@@ -56,4 +56,22 @@ Se realizó el encuentro por Discord con el objetivo de informar los que cada in
 
 Se realizó el encuentro por Discord con el objetivo de realizar y terminar de completar el excel con las historias de usuario.<br/>
 
+## Retrospective meeting
+
+Sprint 2  - Merced
+
+Período: comienzo 01 de octubre hasta 13 de octubre:
+
+Qué funcionó mal:
+
+Factores externos afectaron la disponibilidad de los participantes provocando una mala administración del tiempo. 
+
+Qué funcionó bien:
+
+El flujo de trabajo fue el esperado. Todos trabajaron sobre sus respectivas ramas, sin haber inconvenientes notorios como el sprint anterior.
+La comunicación fue un factor decisivo en los sprints anteriores, este sprint mejoró exponencialmente.
+
+Qué se puede mejorar:
+Realizar una mejor administración del tiempo, empezar las tareas con el mayor tiempo posible para evitar inconvenientes. 
+
 
