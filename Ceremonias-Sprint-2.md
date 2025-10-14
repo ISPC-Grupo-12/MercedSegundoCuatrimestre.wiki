@@ -38,3 +38,13 @@ Se realizo el encuentro por Discord con el objetivo de dividir las responsabilid
 * Luciano Nazareno Di Leo Rodríguez.
 
 Se realizó el encuentro por Discord con el objetivo de resolver dudas respecto a las responsabilidades de cada persona.<br/>
+Reunión del día 09/10
+> Presentes
+* Lara Gele.
+* Mayco David Ardiles.
+* Luciano Nazareno Di Leo Rodríguez.
+
+
+
+Se realizó el encuentro por Discord con el objetivo de realizar y terminar de completar el excel con las historias de usuario.<br/>
+
