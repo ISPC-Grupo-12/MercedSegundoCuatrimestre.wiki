@@ -16,6 +16,18 @@ Se realizo el encuentro por Discord con el objetivo de dividir las responsabilid
 * Pedro Gonzáles:
     * Página individual para cada producto.
     * Pasar validaciones HTML y CSS en W3C (validator.w3.org).
+
+### Reunión del día 08/10
+> Presentes
+* Lara Gele.
+* Mayco David Ardiles.
+* Luciano Nazareno Di Leo Rodríguez.
+* Cintia Osorio Durarte.
+* Pedro Gonzáles.
+
+
+Se realizó el encuentro por Discord con el objetivo de informar los que cada individuo estaba realizando localmente y resolver dudas varias.<br/>
+
     * Testear el sitio con Lighthouse (desde DevTools).
 * Cintia Osorio Durarte:
     * Hacer página de registro.
