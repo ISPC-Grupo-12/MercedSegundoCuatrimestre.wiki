@@ -30,3 +30,11 @@ Se realizo el encuentro por Discord con el objetivo de dividir las responsabilid
     * Listado de productos/servicios.
     * Consultas de Join.
     * Escribir las issues en el kanban board.
+
+### Reunión del día 02/10
+> Presentes
+* Lara Gele.
+* Mayco David Ardiles.
+* Luciano Nazareno Di Leo Rodríguez.
+
+Se realizó el encuentro por Discord con el objetivo de resolver dudas respecto a las responsabilidades de cada persona.<br/>
