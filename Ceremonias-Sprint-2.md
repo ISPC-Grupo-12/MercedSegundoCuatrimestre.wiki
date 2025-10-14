@@ -46,7 +46,7 @@ Se realizó el encuentro por Discord con el objetivo de realizar y terminar de c
 
 Se realizó el encuentro por Discord con el objetivo de informar los que cada individuo estaba realizando localmente y resolver dudas varias.<br/>
 
-###Reunión del día 09/10
+### Reunión del día 09/10
 > Presentes
 * Lara Gele.
 * Mayco David Ardiles.
